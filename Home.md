@@ -15,15 +15,15 @@ _In a computer system, we use the programming language to perform a certain kind
 
 ## Types Of Computer Languages:
 Currently we use three types of language during communication between a computer system. They are as follows:
-1. Machine Level Language (Low-Level Language):
+**1. Machine Level Language (Low-Level Language):**
 
 Machine Level Language is the core language of every computer system. Computer system use binary number system as a language for communication. in binary number system the base of the number system is 2, and in this number system we use two values 0 and 1.
 
-2. Assembly Level Language:
+**2. Assembly Level Language:**
 
 Assembly level language responsible for generating machine level language. in simple way you can say that _**Assembler is responsible for generating the machine code by converting the source code to assembly code.**_ 
 
-3. High Level Language:
+**3. High Level Language:**
 
 High level language is the language which is used by human beings. the languages we used like Sanskrit, Hindi, English, Spanish, etc. These are the high-level language. in computer system we wrote the source code in high-level programming language and, computer change that high-level to machine level language for process/perform a specific task.
 
@@ -44,27 +44,27 @@ So, guys nowadays we are using so many types of computer programming languages f
 
 ## Types Of programming Languages:
 But guys, as per the working style, behavior, features, need, and procedure of process execution the programming languages are divided into these types
-1. Procedural Oriented Programming Language:
+**1. Procedural Oriented Programming Language:**
 
 Procedural Oriented Programming languages are the types of programming languages in which the source code is divided into small parts called functions. Example: C, FORTRAN, ALGOL, etc.
 
-2. Object Oriented Programming Language:
+**2. Object Oriented Programming Language:**
 
 Object Oriented Programming languages are the types of programming languages in which the source code is divided into small parts called Objects. Example: C++, JAVA, Python, etc.
 
-3. Logic Oriented Programming Language:
+**3. Logic Oriented Programming Language:**
 
 Logic Oriented Programming Languages are the types of programming languages which is based on formal mathematical logics. These programming languages represent rules related to a particular problem within a system of formal logic. Example: Absys, Cycl, etc.
 
-4. Query Language:
+**4. Query Language:**
 
 Query Languages are those type of programming languages which is specifically used for Database Management System. Example: MySQL, Oracle SQL, etc.
 
-5. Markup Language:
+**5. Markup Language:**
 
 Markup Languages are those types of programming languages that uses tags in source code. Each tag is used for to perform specific kind of operation and each tag have unique feature and meaning. Example: HTML, XML, etc.
 
-6. Scripting Language:
+**6. Scripting Language:**
 
 Scripting Programming languages are those type of programming languages that are used for communicating with other programming languages. These type of languages does not need the compilation and interpreted procedure for compilation. Example: JavaScript, Node JavaScript, PHP, etc.
 
