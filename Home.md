@@ -61,6 +61,9 @@ Scripting Programming languages are those type of programming languages that are
 So, guys, this is an explanation about Computer Programming language, it's different aspect and types of Computer programming languages that we use in our daily life. 
 These are my social media handles you can follow, subscribe for learn more concepts on different programming languages like: C, C++, Java, Python and many more languages.
 YOUTUBE: [My Problem Solver](https://www.youtube.com/channel/UCoO0oE3Zyl0arMawIqHjmXQ)
+
 FACEBOOK: [Maks Decoding Coding](https://www.facebook.com/MyProblemSolver)
+
 INSTAGRAM: [Maks Decoding Coding](https://www.instagram.com/myproblemsolver_280301/)
+
 LINKEDIN: [My Problem Solver](https://www.linkedin.com/in/myproblemsolvermps280301)
