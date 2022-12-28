@@ -18,9 +18,11 @@ Currently we use three types of language during communication between a computer
 1. Machine Level Language (Low-Level Language):
 
 Machine Level Language is the core language of every computer system. Computer system use binary number system as a language for communication. in binary number system the base of the number system is 2, and in this number system we use two values 0 and 1.
+
 2. Assembly Level Language:
 
 Assembly level language responsible for generating machine level language. in simple way you can say that _**Assembler is responsible for generating the machine code by converting the source code to assembly code.**_ 
+
 3. High Level Language:
 
 High level language is the language which is used by human beings. the languages we used like Sanskrit, Hindi, English, Spanish, etc. These are the high-level language. in computer system we wrote the source code in high-level programming language and, computer change that high-level to machine level language for process/perform a specific task.
