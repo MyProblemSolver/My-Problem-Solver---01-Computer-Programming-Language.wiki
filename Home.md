@@ -1,6 +1,6 @@
 # Welcome to the My Problem Solver - 01 Computer Programming Language wiki!
 
-## * What Is Computer Programming Language?
+## What Is Computer Programming Language?
 Computer Programming Language. the sentence contains three words, and each word has a specific and very unique meaning. 
 Computer defines an electronic calculating machine in which a user/coder/programmer gives input instruction, and computer system process/calculates the input instruction using the already defined procedure of how to find the results by using those inputs and logics, and after processing computer will generate and shows the appropriate output to use user/coder/programmer.
 
@@ -11,9 +11,9 @@ Now coming to the topic programming or programming language. during first genera
 So, from above lines we will come to this conclusion that **The way of communication between programmer and computer is known as programming language. **
 
 ## Definition Of Computer Programming Language:
-_In a computer system, we use the programming language to perform a certain kind of operation, or we create a process that is executed by the computer system. It is a way of communicating between a computer system and human/user/programmer. _
+_In a computer system, we use the programming language to perform a certain kind of operation, or we create a process that is executed by the computer system. It is a way of communicating between a computer system and human/user/programmer._
 
-## * Types Of Computer Languages:
+## Types Of Computer Languages:
 Currently we use three types of language during communication between a computer system. They are as follows:
 1. Machine Level Language (Low-Level Language)
 2. Assembly Level Language 
